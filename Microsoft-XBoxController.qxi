@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE InputProfile>
+<InputProfile xmlns="http://www.qlcplus.org/InputProfile">
+ <Creator>
+  <Name>Q Light Controller Plus</Name>
+  <Version>4.14.3</Version>
+  <Author>Kaiden Richardson</Author>
+ </Creator>
+ <Manufacturer>Microsoft</Manufacturer>
+ <Model>XBox Controller</Model>
+ <Type>HID</Type>
+ <Channel Number="0">
+  <Name>L Stick X</Name>
+  <Type>Slider</Type>
+  <Movement Sensitivity="20">Relative</Movement>
+ </Channel>
+ <Channel Number="1">
+  <Name>L Stick Y</Name>
+  <Type>Slider</Type>
+  <Movement Sensitivity="20">Relative</Movement>
+ </Channel>
+ <Channel Number="2">
+  <Name>Both Triggers</Name>
+  <Type>Slider</Type>
+ </Channel>
+ <Channel Number="3">
+  <Name>R Stick X</Name>
+  <Type>Slider</Type>
+  <Movement Sensitivity="20">Relative</Movement>
+ </Channel>
+ <Channel Number="4">
+  <Name>R Stick Y</Name>
+  <Type>Slider</Type>
+  <Movement Sensitivity="20">Relative</Movement>
+ </Channel>
+ <Channel Number="5">
+  <Name>ButtonA</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="6">
+  <Name>Button B</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="7">
+  <Name>Button X</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="8">
+  <Name>Button Y</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="9">
+  <Name>L Bumper</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="10">
+  <Name>R Bumper</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="13">
+  <Name>L 3</Name>
+  <Type>Button</Type>
+ </Channel>
+ <Channel Number="14">
+  <Name>R 3</Name>
+  <Type>Button</Type>
+ </Channel>
+</InputProfile>
